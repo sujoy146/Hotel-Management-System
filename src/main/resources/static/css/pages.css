@@ -1,0 +1,219 @@
+
+.nopadding{
+	padding-left: 0;
+	padding-right: 0;
+}
+body {
+  background: url('../img/reception1.jpg') no-repeat center center fixed;
+  background-size: cover;
+   color: #ffffff;/* makes it fill the whole page */
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.7); /* semi-transparent dark layer */
+  z-index: -1;
+}
+/* Keep data values readable */
+.value {
+  color: #f1f1f1; /* slightly softer white */
+}
+
+/* Style links (Update Avatar, Change Password, Edit Info, etc.) */
+a {
+  color:#2D68C4;   /* golden color for links */
+  font-weight: 600;
+  transition: color 0.3s;
+}
+a:hover {
+  color: #2a52be;   /* lighter gold on hover */
+  text-decoration: none;
+}
+
+/* Section titles */
+h4.modal-title {
+  color: #fff;
+}
+
+/* Input fields still readable */
+input.form-control {
+  color: #000;       /* keep text black inside inputs */
+  background: #fff;  /* white background */
+}
+
+
+.userpic{
+	width: 50%;
+	border-radius: 50%;
+	border: 1px solid black;
+	margin-left:25%;
+}
+
+.username{
+	text-align: center;
+	margin-top: 20px;
+	font-size: 1.7rem;
+}
+
+.glyphicon{
+	margin-right: 0;
+}
+
+.fdata {
+    padding-left: 2%;
+    width: 100%;
+    margin: 0 auto;
+    line-height: 3.2;
+    border-bottom: 2px solid #e6e6e6;
+    overflow: hidden;
+    float: left;
+}
+
+.alterinfo{
+	margin-bottom: 20px !important;
+}
+/* Prevent hover on header row */
+.table-hover thead tr:hover {
+  background-color: transparent !important;
+}
+
+/* Custom hover color for data rows */
+.table-hover tbody tr:hover {
+  background-color: rgba(74,144,226,0.2); /* soft blue highlight */
+  cursor: pointer;
+}
+
+/* Stat card box */
+.list-group1 {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #333 !important;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.list-group1 .badge {
+  background: #1E90FF; /* golden theme */
+  font-size: 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.6rem;
+}
+
+.list-group1:hover {
+  box-shadow: 0 0 18px #1E90FF; /* glowing gold */
+  transform: translateY(-3px);
+}
+/* Modal header */
+.modal-header {
+  background: #1e3c72; /* dark blue */
+  color: #fff;
+  border-bottom: none;
+}
+.modal-title {
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+/* Modal body */
+.modal-body {
+  background: #ffffff; /* keep clean white */
+  color: #333;         /* dark gray for text */
+  font-size: 1.5rem;
+}
+
+/* Labels inside forms */
+.modal-body label {
+  color: #444;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+/* Input fields */
+.modal-body .form-control {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.6rem 1rem;
+  font-size: 1.4rem;
+  color: #333;
+  background: #fff;
+  box-shadow: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.modal-body .form-control:focus {
+  border-color: #b8860b; /* gold */
+  box-shadow: 0 0 6px rgba(184,134,11,0.4);
+  outline: none;
+}
+
+/* Confirm button */
+.btn-success {
+  background: #b8860b;  /* gold theme */
+  border: none;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-success:hover {
+  background: #d4af37;  /* brighter gold */
+  transform: scale(1.05);
+}
+
+/* Close button (X) */
+.modal-header .close {
+  color: #fff;
+  opacity: 1;
+}
+.modal-header .close:hover {
+  color: #ffd369;
+}
+
+/* Datepicker dropdown */
+.datepicker {
+  background-color: #ffffff !important;  /* white background */
+  color: #333 !important;               /* dark text */
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 8px;
+  z-index: 1051 !important; /* ensure it's above modals */
+}
+
+/* Date cells */
+.datepicker table tr td,
+.datepicker table tr th {
+  color: #333 !important;       /* normal text */
+  font-weight: 500;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+/* Hovered date */
+.datepicker table tr td:hover {
+  background: #f1f1f1;
+  color: #000 !important;
+}
+
+/* Today highlight */
+.datepicker table tr td.today {
+  background: #b8860b !important;   /* gold */
+  color: #fff !important;
+}
+
+/* Selected date */
+.datepicker table tr td.active,
+.datepicker table tr td.active:hover {
+  background: #1e3c72 !important;   /* dark blue */
+  color: #fff !important;
+}

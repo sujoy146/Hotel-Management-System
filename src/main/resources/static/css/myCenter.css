@@ -1,0 +1,86 @@
+.navbar-default {
+transition: all 0.6s;
+background-color: #1e3c72;
+border: 0;
+border-radius: 0;
+}
+
+.navli{
+  background: #4169E1;          /* gold/bronze background */
+  color: white !important;      /* text color */           /* rounded corners */
+  margin-top: 0px;             /* aligns better with navbar */
+  margin-right: 0px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.navbar-default .navbar-nav>li>a {
+color: white;
+font-weight: 500;
+}
+
+
+.navbar-default .navbar-nav>li>a:hover {
+color: #ffd369;
+transition: color 0.3s ease;
+}
+
+
+.navbar-default .navbar-toggle .icon-bar {
+background-color: white;
+}
+
+
+.navbar-nav>li>a {
+padding-top: 1.7rem;
+}
+
+
+.main {
+margin-top: -20px;
+}
+
+
+.nopadding {
+padding: 0;
+}
+
+
+.navlist {
+min-height: 100vh;
+background: #254552;
+box-shadow: inset -2px 0 8px rgba(0,0,0,0.2);
+}
+
+
+a.list-group-item {
+color: #cfd8dc;
+padding: 1rem 2rem;
+transition: all 0.3s;
+}
+
+
+.list-group-item {
+background: transparent;
+border: 0;
+border-radius: 0;
+font-size: 1.5rem;
+}
+
+
+.list-group-item:hover, .list-group-item:focus {
+background-color: rgba(255,255,255,0.05) !important;
+color: #ffffff !important;
+}
+
+
+.list-group-item.active, .list-group-item.active:hover {
+background: #20343D !important;
+color: white !important;
+border: 0;
+}
+
+
+.mainFrame {
+width: 100%;
+height: calc(100vh - 120px);
+border: none;
+}

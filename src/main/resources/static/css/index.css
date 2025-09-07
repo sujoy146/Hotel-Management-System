@@ -1,0 +1,123 @@
+.navbar-default{
+	transition: all 0.6s;
+	background-color: rgba(0,0,0,.7);
+	border: 0;
+	border-radius: 0;
+}
+
+
+.header{
+	text-align: center;
+	letter-spacing: 1rem;
+}
+
+.navbar{
+	min-height: 5.4rem !important;
+}
+
+
+@media screen and (min-width:1000px){
+
+.nav-con{
+	padding: 0 12rem;
+}
+
+}
+
+
+
+label{
+	display: none;
+}
+.logindiv {
+  border: 1px solid #808080;
+  padding: 2.5rem 3rem;
+  background: rgba(255,255,255,0.95);
+  position: relative;
+  margin: 0;                   /* remove margin-top */
+  height: auto;                /* let content decide height */
+  width: 100%;
+  max-width: 420px;            /* control width */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+}
+
+.login-h{
+	border-bottom: 2px solid #337AB7;
+	text-align: center;
+	letter-spacing: 2.5px;
+}
+
+.login-f{
+	padding-top: 2rem !important;
+
+}
+.navbar-brand {
+  font-family: "Georgia", serif;          /* classy serif font */
+  font-size: 3.8rem;                      /* bigger */
+  font-weight: 700;
+  letter-spacing: 3px;                    /* elegant spacing */
+  display: flex;
+  align-items: center;
+  padding-top: 1.2rem;
+  color: #EDEDED;
+  text-transform: uppercase;              /* all caps for authority */
+  background: linear-gradient(90deg, #d4af37, #b8860b); /* gold effect */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.4); /* subtle depth */
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);                                /* slight zoom */
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.7);          /* glowing gold */
+}
+
+.forminput{
+	height: 4rem;
+}
+
+.main{
+	background: url('../img/bgpic.png') no-repeat;
+	background-repeat:no-repeat;
+    background-size: cover;
+	min-height: 40rem;
+}
+
+input[type="text"],
+input[type="password"]{
+	text-indent:2.3rem;
+	font-weight:normal;
+	color:black;
+	background:url('../img/login-sprite.png') no-repeat white;
+	background-position:3% 10%;
+}
+
+input[type="password"]{
+	background-position:3% 90%;
+}
+
+.inputcode{
+	background-position:3% 90% !important;
+}
+
+.code{
+	height: 4rem;
+	width: 100%;
+	border:1px solid #3D86ED;
+	border-radius: 5px;
+}
+
+.loginbtn{
+	background: #419FD8;
+	color: white;
+
+	box-shadow: 0 0 25px #888; /* golden glow */
+     transform: translateY(-4px);
+}
+
+.loginbtn:hover{
+	background: #5D89FA;
+	color: white;
+}

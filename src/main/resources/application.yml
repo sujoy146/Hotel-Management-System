@@ -1,0 +1,57 @@
+# Server settings
+server:
+  port: 80
+  servlet:
+    context-path: /
+  tomcat:
+    uri-encoding: UTF-8
+
+# Spring Datasource using Druid + MySQL 8
+spring:
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    url: jdbc:mysql://127.0.0.1:3306/hotel_management?useSSL=false&serverTimezone=Asia/Shanghai&nullCatalogMeansCurrent=true&useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true&allowPublicKeyRetrieval=true
+    username: root
+    password: "Sujoy@12345"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    initial-size: 1
+    min-idle: 1
+    max-active: 20
+    max-wait: 60000
+    time-between-eviction-runs-millis: 60000
+    min-evictable-idle-time-millis: 300000
+    validation-query: SELECT 1
+    test-while-idle: true
+    test-on-borrow: false
+    test-on-return: false
+    pool-prepared-statements: false
+    max-pool-prepared-statement-per-connection-size: 20
+
+
+  # Thymeleaf settings
+  thymeleaf:
+    cache: false
+
+  # Static resources
+  resources:
+    static-locations: classpath:/META-INF/resources/,classpath:/resources/,classpath:/static/
+
+  # HTTP encoding
+  http:
+    encoding:
+      charset: UTF-8
+      force: true
+      enabled: true
+
+# MyBatis mapper & model paths
+mybatis:
+  mapper-locations: classpath:mappers/*.xml
+  type-aliases-package: com.jiudian.manage.model
+
+# PageHelper settings
+pagehelper:
+  helperDialect: mysql
+  reasonable: false
+  supportMethodsArguments: true
+  params: count=countSql
+  returnPageInfo: check

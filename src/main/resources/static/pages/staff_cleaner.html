@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" Content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <link rel="stylesheet" type="text/css" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="../css/myCenter.css">
+  <link rel="stylesheet" type="text/css" href="../css/pages.css">
+</head>
+
+<body>
+<div class="col-md-11 col-xs-11 nopadding" style="padding-top:3rem;padding-left: 3rem">
+  <div class="table-responsive">
+    <a href="#" style="font-size:1.7rem" data-toggle="modal" data-target="#addUser" >
+      <span class="glyphicon glyphicon-pencil"></span>
+      <span>Add Cleaner</span>
+    </a>
+    <table class="table table-bordered table-hover" style="margin-top: 10px" id="staffList">
+      <tr><th>Account</th><th>Employee ID</th><th>Name</th><th>Age</th><th>Position</th><th>Contact</th><th>Actions</th></tr>
+    </table>
+    <div class="col-md-12">
+      <form class="form-inline">
+        <div class="form-group" style="margin-right: 10xp">
+          <a href="#" id="pre">Previous Page</a>
+        </div>
+        <div class="form-group" style="margin-left: 10px">
+          <a href="#" id="next">Next Page</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="addUser" tabindex="-1" role="dialog">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title">Add Cleaner</h4>
+      </div>
+      <div class="modal-body" style="width: 80%;padding-left:20%">
+        <div class="form-group alterinfo">Enter Account:
+          <label for="newAcc">Account</label>
+          <input type="text" name="newAcc" class="form-control" id="inputAccount">
+        </div>
+        <div class="form-group alterinfo">Enter Password:
+          <label for="newPwd">Password</label>
+          <input type="text" name="newPwd" class="form-control" id="inputPwd">
+        </div>
+        <div class="form-group alterinfo">
+          <input type="button" id="addUserBtn" class="btn btn-success" value="Confirm"/>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+<script type="text/javascript" src="../js/jquery.min.js"></script>
+<script type="text/javascript" src="../js/bootstrap.min.js"></script>
+<script type="text/javascript" src="../js/staff_cleaner.js"></script>

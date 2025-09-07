@@ -1,0 +1,25 @@
+.bs-docs-footer {
+padding: 2rem 1rem;
+min-height: 12rem;
+color: #ccc;
+text-align: center;
+background: linear-gradient(to right, #1c1c1c, #2a2a2a);
+font-size: 0.95rem;
+}
+
+
+.bs-docs-footer a {
+color: #f1f1f1;
+transition: color 0.3s ease;
+}
+
+
+.bs-docs-footer a:hover {
+color: #4fa3f7;
+text-decoration: none;
+}
+
+
+.bs-docs-footer p {
+margin: 0;
+}
