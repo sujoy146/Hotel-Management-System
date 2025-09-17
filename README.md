@@ -1,53 +1,112 @@
-System roles are divided into two types: managers (administrators) and employees (ordinary users). Managers (administrators) have the authority to view all reservations, delete rooms, view employees, add employees, etc. Employees (ordinary users) have the authority to view available rooms, make customer reservations, modify reservations, delete reservations, register new customers, etc. (tasks are self-defined)
+# 🏨 Hotel Management System Overview
 
+## ✅ System Roles
 
+| User             | Permissions                                                                                                   |
+|------------------|---------------------------------------------------------------------------------------------------------------|
+| **Manager**      | Add, delete, and view guest rooms, manage employee information, view own salary                           |
+| **Employee**     | Check room availability, make/cancel reservations, modify orders, check-out, view own salary             |
+| **Cleaner**      | View rooms to clean, confirm sanitation, update room status, view own salary                              |
+| **Administrator**| Manage all personnel (modify permissions, reset passwords), manage salaries, view performance and orders |
 
+---
 
+## ⚙️ Main Process Flow
 
-User Roles
+1. Manager sets room status and nightly price.  
+2. Customers reserve rooms via staff or self-service, specifying date/time (including hourly).  
+3. Upon checkout, cleaner receives notification to sanitize the room.  
+4. After cleaning confirmation, room becomes available and a new random password is set.  
+5. Manager sets salary for all employees based on performance ratios.
 
-| User | Permissions |
-| ------- | :----------------------------------------------- |
-| Manager | Add, delete, and check guest rooms, add, delete, and check employee information, and view your own salary |
-| Employee 2 | Check availability, reserve a room, cancel a reservation, check out, and view salary |
-Cleaner 3 | Receive information from guests after check-out, clean, and check your salary.
-|         |                                                  |
-| Admin | View all room information and revenue information, add, delete, modify, and query manager information. |
+---
 
-# Main Process
+## 📋 Main Entities
 
-1. The manager sets the room status and sets the nightly price.
+- **User**  
+  Attributes:  
+  - User ID  
+  - Account Name  
+  - Password  
+  - Real Name  
+  - Age  
+  - ID Number  
+  - Permissions  
+  - Mobile Number  
+  - Total Performance
 
-2. Customers can reserve rooms through staff or reserve rooms by themselves and can choose the reservation time (including hourly rooms)
+- **Order**  
+  Attributes:  
+  - Order ID  
+  - Room ID  
+  - User ID  
+  - Start Time  
+  - End Time  
+  - Total Price  
+  - Current Status (paid, pending payment, checked in, not checked in, canceled)
 
-3. When the guest checks out, the cleaning staff will be notified to clean the room. After the cleaning staff confirms the sanitation, the room will become available for booking again and the password will be randomly generated again.
+- **Room**  
+  Attributes:  
+  - Room ID  
+  - Room Type  
+  - Room Location  
+  - Room Price  
+  - Room Status (0. Disabled, 1. Unreserved, 2. Reserved, 3. To be cleaned)  
+  - Room Password
 
-5. The boss can set the salary of managers, employees and cleaners and distribute them according to the performance ratio
+- **Configuration**  
+  Attributes:  
+  - Manager Salary %  
+  - Employee Salary %  
+  - Cleaner Salary %  
+  - Manager Base Salary  
+  - Employee Base Salary  
+  - Cleaner Base Salary
 
-# Main Entity
+---
 
-User: User ID, account name, password, real name, age, ID number, permissions, total performance.
+## 👤 Personal Information Management
 
-Order: order ID, room ID, user ID, start time, end time, total price, current status (paid, pending payment, checked in, not checked in, canceled)
+- Modify personal info  
+- Modify avatar
 
-Room: room ID, room location, room price, room status (0. disabled, 1. unreserved, 2. reserved, 3. to be cleaned), room password
+---
 
-Configuration: manager salary percentage, employee salary percentage, cleaner salary percentage, manager base salary, employee base salary, cleaner base salary
+## 🧱 Feature Breakdown
 
+### 🔧 Manager
+- Employee Management (Add, Delete Employees)  
+- Room Management (Add, Delete, Modify Room Status)  
+- Order Viewing
 
-Revise:
+### 🛎️ Staff
+- Room Booking (Display Room List → Generate Order → Fill Info)  
+- Order Management (Payment, Modify Order, Checkout, Cancel, View Orders)
 
-Employee plus mobile number, room plus room type
+### 🧹 Cleaner
+- View Rooms To Be Cleaned  
+- Update Room Status
 
+### 👑 Administrator
+- Personnel Management (Modify Permissions, Password Reset)  
+- Salary Management (Modify Salary Configs)  
+- Performance Management (View Summary, View All Orders)
 
+---
 
-Personal information management (modify information, modify avatar)
+## 🌐 Website Preview
 
-Manager: Employee management (add and delete employees), room management (add, delete, modify to inactive or unbooked), order viewing;
+### 🏠 Home Page  
+![Home Page](images/homepage.png)
 
-Staff: room booking (1. Display room list -> Generate order, fill in information), order management (payment, room modification, check-out, order cancellation, order list)
+### 📋 Room List Page  
+![Room List](images/roomlist.png)
 
-Cleaner: View the list of rooms to be cleaned and modify the room status
+### 📝 Order Management Page  
+![Order Management](images/ordermanagement.png)
 
-Administrator (personnel management (authority modification, password reset), salary management (modification), performance (view summary, all order lists))
+### 🧹 Cleaner Dashboard  
+![Cleaner Dashboard](images/cleaner_dashboard.png)
 
+### 👤 User Profile Page  
+![User Profile](images/userprofile.png)
